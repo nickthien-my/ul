@@ -9,10 +9,18 @@ title: Resident Evil 4 (2005)
 > **Release Date:** February 28th, 2014
 ## Activity
 ### November 29th, 2026
+Started out today's session by replaying the earlier section of the game. I had missed one of the earlier optional achievements and I didn't want to have that in the back of my mind when I eventually replay the campaign on hard so I loaded up an earlier save just to unlock the achievement. I skipped most of the pickups and just ran past as many of the enemies as I could to get to the lake.
 #### Do Not Shoot the Water!
 ![[Do Not Shoot the Water!.jpg]]
 
 ![[Do Not Shoot the Water!.png]]
+
+I took a short break before continuing the game.
+#### A Bloodline Severed
+![[A Bloodline Severed.jpg]]
+
+![[A Bloodline Severed.png]]
+
 ### November 28th, 2026
 #### A Rock and a Hard Place
 ![[A Rock and a Hard Place.jpg]]  
@@ -32,7 +40,7 @@ title: Resident Evil 4 (2005)
 - [x] Do Not Shoot the Water!
 - [x] A Rock and a Hard Place
 - [x] Secure the Ballistics
-- [ ] A Bloodline Severed
+- [x] A Bloodline Severed
 - [ ] A Terrifying Assassin
 - [ ] The Castellan Falls
 - [ ] The Ties That Bind
