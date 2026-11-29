@@ -1,5 +1,5 @@
 ---
-title: Monster Hunter Rise
+title: Resident Evil 4 (2005)
 ---
 ![[Resident Evil 4 (2005).jpg]]
 
@@ -8,23 +8,28 @@ title: Monster Hunter Rise
 > **Publisher:** [[Capcom]]
 > **Release Date:** February 28th, 2014
 ## Activity
+### November 29th, 2026
+#### Do Not Shoot the Water!
+![[Do Not Shoot the Water!.jpg]]
+
+![[Do Not Shoot the Water!.png]]
 ### November 28th, 2026
 #### A Rock and a Hard Place
 ![[A Rock and a Hard Place.jpg]]  
 
-![[A Rock and a Hard Place.png|500]]
+![[A Rock and a Hard Place.png]]
 
 #### Secure the Ballistics
 ![[Secure the Ballistics.jpg]]
 
-![[Secure the Ballistics.png|500]]
+![[Secure the Ballistics.png]]
 ### November 24th, 2025
 #### It Begins With a Ring
 
 ![[It Begins With a Ring.jpg]]
 ## Achievements
 - [x] It Begins With a Ring
-- [ ] Do Not Shoot the Water!
+- [x] Do Not Shoot the Water!
 - [x] A Rock and a Hard Place
 - [x] Secure the Ballistics
 - [ ] A Bloodline Severed
