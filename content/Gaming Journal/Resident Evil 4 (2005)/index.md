@@ -18,7 +18,7 @@ Started out today's session by replaying the introductory section of the game. I
 ---
 
 Later on that day, I continued from the house defense and made my way out of the village.
-This time around I went through the left route which is where you meet the Sisters. The right would lead you to a fight with Gigantous.
+This time around I went through the left route which is where you meet the Bella Sisters. The right path leading you to El Gigante.
 
 ![[RE42005_2026_1129_001.png]]
 
@@ -28,11 +28,9 @@ Nearing the end of the set piece, I'm reminded of how good Resident Evil 4's gam
 
 ![[RE42005_2026_1129_003.png]]
 
-The game also tries it's best during this initial section to provide as many different set pieces as possible that don't overstay their welcome. During this session alone, I had this combat gauntlet with the Chainsaw Sisters that appear only once, conveyor belt, boss fight with Village Chief before culminating with a truck about to run you over and a chase up a hill to the castle.
+The game also tries it's best during this initial section to provide as many different set pieces as possible that don't overstay their welcome. During this session alone, I had this combat gauntlet with the Bella Sisters, the gondola sniping section, the boss fight with the village chief, Bitores Méndez, before culminating with a truck about to run you over and a chase up a hill to the castle.
 
 ![[RE42005_2026_1129_004.png]]
-
-Next time, the castle section.
 
 ![[RE42005_2026_1129_005.png]]
 
