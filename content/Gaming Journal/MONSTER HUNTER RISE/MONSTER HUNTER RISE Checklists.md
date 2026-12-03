@@ -80,7 +80,7 @@ tags:
 ### Arzuros
 - [ ] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Lagombi
 - [ ] Large Crown
 - [ ] Mini Crown
@@ -102,11 +102,11 @@ tags:
 - [ ] Mini Crown
 - [ ] Scroll
 ### Daimyo Hermitaur
-- [ ] Large Crown
+- [x] Large Crown
 - [x] Mini Crown
 - [ ] Scroll
 ### Khezu
-- [ ] Large Crown
+- [x] Large Crown
 - [ ] Mini Crown
 - [ ] Scroll
 ### Tetranodon
@@ -116,9 +116,9 @@ tags:
 ### Bishaten
 - [ ] Large Crown
 - [x] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Blood Orange Bishaten
-- [ ] Large Crown
+- [x] Large Crown
 - [x] Mini Crown
 - [ ] Scroll
 ### Pukei-Pukei
@@ -136,13 +136,13 @@ tags:
 ### Somnacanth
 - [ ] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Rathian
 - [x] Large Crown
 - [ ] Mini Crown
 - [x] Scroll
 ### Barioth
-- [ ] Large Crown
+- [x] Large Crown
 - [ ] Mini Crown
 - [ ] Scroll
 ### Tobi-Kadachi
@@ -163,12 +163,12 @@ tags:
 - [x] Scroll
 ### Mizutsune
 - [x] Large Crown
-- [ ] Mini Crown
+- [x] Mini Crown
 - [x] Scroll
 ### Goss Harag
 - [ ] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Garangolm
 - [ ] Large Crown
 - [ ] Mini Crown
@@ -184,7 +184,7 @@ tags:
 ### Almudron
 - [ ] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Zinogre
 - [ ] Large Crown
 - [ ] Mini Crown
@@ -195,7 +195,7 @@ tags:
 - [ ] Scroll
 ### Diablos
 - [ ] Large Crown
-- [ ] Mini Crown
+- [x] Mini Crown
 - [ ] Scroll
 ### Rakna-Kadaki
 - [ ] Large Crown

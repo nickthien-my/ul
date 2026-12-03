@@ -26,7 +26,7 @@ tags:
 - [x] Great Wirebug Plate
 - [ ] Hunting Helpers Plate
 - [ ] Golden Spiribug Plate
-- [ ] Antique Bookmark
+- [x] Antique Bookmark
 - [x] Deft-hand Rod
 - [x] Well-done Grillmeister
 - [x] Copper Ecologist's Award
@@ -38,7 +38,7 @@ tags:
 - [x] Good Luck Charm
 - [x] Palamute Gear Tune-up Kit
 - [x] Luxury Armor Stand
-- [ ] Master's Black Belt
+- [x] Master's Black Belt
 - [x] Chef's Trusty Tools
 - [x] Cohoots' Dresser
 - [x] Runner's Sandals
@@ -49,8 +49,8 @@ tags:
 - [x] Arena Fighter Certificate
 - [ ] From Palicoes, with Love
 - [x] Colorful Armor Stand
-- [ ] Petalace Arrangement Vase
-- [ ] Fan of Fading Crimson
+- [x] Petalace Arrangement Vase
+- [x] Fan of Fading Crimson
 - [ ] Fan of True Ascendancy
 - [ ] Adept Hunter Certificate
 - [ ] Sturdy Padlock
@@ -83,9 +83,9 @@ tags:
 | **Antique Bookmark**             | Awarded for finding many Old Messages. Adorned with a tasteful pattern.                                                                                        |
 | **Deft-hand Rod**                | Awarded for catching many fish. Feels familiar in your hands. One cast, one catch!                                                                             |
 | **Well-done Grillmeister**       | Awarded for cooking a well-done steak 30 times. Good job, and well done!                                                                                       |
-| **Copper Ecologist's Award**     | Awarded for photographing many [[Gaming Journal/MONSTER HUNTER RISE/MONSTER HUNTER RISE Checklists#Hunting Helpers\|Hunting Helpers]]. Proof you've expanded your hunter horizons. |
-| **Silver Ecologist's Award**     | Awarded by one enthusiastic researcher for photographing many [[Gaming Journal/MONSTER HUNTER RISE/MONSTER HUNTER RISE Checklists#Rare Creatures\|Rare Creatures]].                |
-| **Gold Ecologist's Award**       | Awarded for photographing many [[Gaming Journal/MONSTER HUNTER RISE/MONSTER HUNTER RISE Checklists#Endemic Life\|Endemic Lifeforms]]. Now you're a Guild-recognized researcher!    |
+| **Copper Ecologist's Award**     | Awarded for photographing many [[MONSTER HUNTER RISE Checklists#Hunting Helpers\|Hunting Helpers]]. Proof you've expanded your hunter horizons. |
+| **Silver Ecologist's Award**     | Awarded by one enthusiastic researcher for photographing many [[MONSTER HUNTER RISE Checklists#Rare Creatures\|Rare Creatures]].                |
+| **Gold Ecologist's Award**       | Awarded for photographing many [[MONSTER HUNTER RISE Checklists#Endemic Life\|Endemic Lifeforms]]. Now you're a Guild-recognized researcher!    |
 | **Extravagant Cashbox**          | Awarded for earning 1,000,000 zenny. Heavy with impressively intricate goldwork.                                                                               |
 | **Well-worn Cashbox**            | Awarded for accumulating 100,000 Kamura Points. Gleams with polish despite great use.                                                                          |
 | **Thank-mew Letter**             | Awarded for hiring 50 Buddies. We a-purr-eciate your fur-iendly patronage!                                                                                     |
@@ -115,7 +115,7 @@ tags:
 - [x] Royal Request for Cooperation
 - [x] Long-Distance Binoculars
 - [x] Survey Cape
-- [ ] Azure Feather Fountain Pen
+- [x] Azure Feather Fountain Pen
 - [ ] Majestic Desk Banner
 - [ ] Royal Declaration of Gratitude
 - [ ] Record of Utmost Valor - Master
@@ -139,10 +139,10 @@ tags:
 - [x] Secret Honey Jar
 - [ ] Napping Felyne and Canyne
 - [x] Sojourn Necklace
-- [ ] Buddy Whistle
+- [x] Buddy Whistle
 - [x] Flaky Canyne Pie
 - [ ] Polychrome Acorn
-- [ ] Windbreaker Scarf
+- [x] Windbreaker Scarf
 - [x] Jewelgrass Planter
 - [ ] Unbreakable Bag
 - [ ] Comfortable Sandals
