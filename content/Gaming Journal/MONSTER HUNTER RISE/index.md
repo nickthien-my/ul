@@ -56,7 +56,13 @@ title: MONSTER HUNTER RISE
 | ![[Frozen Lampsquid Earring.jpg\|64]] | **Frozen Lampsquid Earring**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for completing 50 quests in the Frost Islands. A relic encased in primeval ice.</span> |
 | ![[Silver Cactus Ring.jpg\|64]]       | **Silver Cactus Ring**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for completing 50 quests in the Sandy Plains. A peculiar silver cactus ring.</span>          |
 ### December 2nd, 2026
-![[Windbreaker Scarf.jpg|75]] ![[Shabby Canyne Saddle.jpg|75]] ![[Buddy Whistle.jpg|75]] ![[Azure Feather Fountain Pen.jpg|75]] ![[Transcender's Red Sash.jpg|75]] 
+| Icon                                    | Achievement                                                                                                                                                                  |
+| :-------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Windbreaker Scarf.jpg\|64]]          | **Windbreaker Scarf**<br><span style="opacity:0.75;font-size:0.9em;">Ignore wind as you whip through the world. Awarded for performing many Switch Skill Swaps.</span>       |
+| ![[Shabby Canyne Saddle.jpg\|64]]       | **Shabby Canyne Saddle**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for riding Canynes many times. Worn in odd places from use on countless voyages.</span>      |
+| ![[Buddy Whistle.jpg\|64]]              | **Buddy Whistle**<br><span style="opacity:0.75;font-size:0.9em;">A simple flute with far-reaching tones. Awarded to those who have found a lot of Recon destinations.</span> |
+| ![[Azure Feather Fountain Pen.jpg\|64]] | **Azure Fountain Pen**<br><span style="opacity:0.75;font-size:0.9em;">A fountain pen with a blue feather gifted by Fiorayne. Awarded for hunting the Lunagaron.</span>       |
+| ![[Transcender's Red Sash.jpg\|64]]     | **Transcender's Red Sash**<br><span style="opacity:0.75;font-size:0.9em;">Its refinement exceeds human capability. Awarded for obtaining even more Switch Skills.</span>     |
 ### December 1st, 2026
 ![[Petalace Arrangement Vase.jpg|75]] ![[Master's Black Belt.jpg|75]] ![[Fan of Fading Crimson.jpg|75]]
 ### November 18th, 2026
