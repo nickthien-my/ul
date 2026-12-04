@@ -44,9 +44,17 @@ title: MONSTER HUNTER RISE
 </div>
 
 ### December 4th, 2026
-![[From Palicoes, with Love.jpg|75]] ![[Hunter's Bronze Shield.jpg|75]] ![[Great Wirebug Medal.jpg|75]] ![[Hunting Helpers Plate.jpg|75]]
+| Icon                                  | Achievement                                                                                                                                                               |
+| :------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ![[From Palicoes, with Love.jpg\|64]] | **From Palicoes, with Love**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for raising various support-type Palicoes to their maximum levels.</span>             |
+| ![[Hunter's Bronze Shield.jpg\|64]]   | **Hunter's Bronze Shield**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for hunting 100 large master rank monsters.</span>                                      |
+| ![[Great Wirebug Medal.jpg\|64]]      | **Great Wirebug Medal**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for discovering a lot of Great Wirebug launch points in the Jungle and the Citadel.</span> |
+| ![[Hunting Helpers Plate.jpg\|64]]    | **Hunting Helpers Plate**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for gathering 500 Hunting Helpers. Features a beautiful depiction of them.</span>        |
 ### December 3rd, 2026
-![[Frozen Lampsquid Earring.jpg|75]] ![[Silver Cactus Ring.jpg|75]]
+| Icon                                  | Achievement                                                                                                                                                                |
+| :------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Frozen Lampsquid Earring.jpg\|64]] | **Frozen Lampsquid Earring**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for completing 50 quests in the Frost Islands. A relic encased in primeval ice.</span> |
+| ![[Silver Cactus Ring.jpg\|64]]       | **Silver Cactus Ring**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for completing 50 quests in the Sandy Plains. A peculiar silver cactus ring.</span>          |
 ### December 2nd, 2026
 ![[Windbreaker Scarf.jpg|75]] ![[Shabby Canyne Saddle.jpg|75]] ![[Buddy Whistle.jpg|75]] ![[Azure Feather Fountain Pen.jpg|75]] ![[Transcender's Red Sash.jpg|75]] 
 ### December 1st, 2026
