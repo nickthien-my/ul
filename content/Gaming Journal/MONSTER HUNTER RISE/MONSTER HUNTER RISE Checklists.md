@@ -66,7 +66,7 @@ tags:
 - [ ] Mini Crown
 - [x] Scroll
 ### Great Baggi
-- [ ] Large Crown
+- [x] Large Crown
 - [ ] Mini Crown
 - [x] Scroll
 ### Kulu-Ya-Ku
@@ -75,8 +75,8 @@ tags:
 - [x] Scroll
 ### Great Wroggi
 - [x] Large Crown
-- [ ] Mini Crown
-- [ ] Scroll
+- [x] Mini Crown
+- [x] Scroll
 ### Arzuros
 - [ ] Large Crown
 - [ ] Mini Crown
@@ -100,7 +100,7 @@ tags:
 ### Barroth
 - [x] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Daimyo Hermitaur
 - [x] Large Crown
 - [x] Mini Crown
@@ -130,9 +130,9 @@ tags:
 - [ ] Mini Crown
 - [ ] Scroll
 ### Basarios
-- [ ] Large Crown
-- [ ] Mini Crown
-- [ ] Scroll
+- [x] Large Crown
+- [x] Mini Crown
+- [x] Scroll
 ### Somnacanth
 - [ ] Large Crown
 - [ ] Mini Crown
@@ -167,7 +167,7 @@ tags:
 - [x] Scroll
 ### Goss Harag
 - [ ] Large Crown
-- [ ] Mini Crown
+- [x] Mini Crown
 - [x] Scroll
 ### Garangolm
 - [ ] Large Crown
@@ -189,14 +189,19 @@ tags:
 - [ ] Large Crown
 - [ ] Mini Crown
 - [x] Scroll
-### Tigrex
-- [ ] Large Crown
-- [ ] Mini Crown
-- [ ] Scroll
-### Diablos
+### Lunagaron
+
 - [ ] Large Crown
 - [x] Mini Crown
 - [ ] Scroll
+### Tigrex
+- [ ] Large Crown
+- [ ] Mini Crown
+- [x] Scroll
+### Diablos
+- [ ] Large Crown
+- [x] Mini Crown
+- [x] Scroll
 ### Rakna-Kadaki
 - [ ] Large Crown
 - [ ] Mini Crown

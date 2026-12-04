@@ -17,31 +17,34 @@ title: MONSTER HUNTER RISE
 
 <div style="background: #FFFDD0; border: 1px solid #e4e4e7; border-radius: 12px; padding: 16px; font-family: sans-serif; margin: 12px 0;">
   <div style="display: flex; justify-content: flex-start; align-items: baseline; margin-bottom: 10px;">
-    <span style="font-size: 28px; font-weight: 800; color: #6d28d9;">48% <span style="font-size: 13px; font-weight: 400; color: #52525b;">(48 / 100)</span></span>
+    <span style="font-size: 28px; font-weight: 800; color: #6d28d9;">52% <span style="font-size: 13px; font-weight: 400; color: #52525b;">(52 / 100)</span></span>
   </div>
   <div style="display: flex; width: 100%; height: 22px; background: #e4e4e7; border-radius: 999px; overflow: hidden; gap: 2px;">
-    <div title="Oct 9: +1 achievement(s)" style="width: 1.00%; background: #7C3AED;"></div>
-    <div title="Oct 18: +1 achievement(s)" style="width: 1.00%; background: #833DE7;"></div>
-    <div title="Oct 19: +4 achievement(s)" style="width: 4.00%; background: #8A40E1;"></div>
-    <div title="Oct 20: +2 achievement(s)" style="width: 2.00%; background: #9143DC;"></div>
-    <div title="Oct 22: +1 achievement(s)" style="width: 1.00%; background: #9846D6;"></div>
-    <div title="Oct 27: +1 achievement(s)" style="width: 1.00%; background: #9F49D0;"></div>
-    <div title="Oct 28: +2 achievement(s)" style="width: 2.00%; background: #A64CCA;"></div>
-    <div title="Oct 29: +1 achievement(s)" style="width: 1.00%; background: #AD4FC5;"></div>
-    <div title="Oct 30: +1 achievement(s)" style="width: 1.00%; background: #B452BF;"></div>
-    <div title="Oct 31: +2 achievement(s)" style="width: 2.00%; background: #BC56B9;"></div>
-    <div title="Nov 9: +3 achievement(s)" style="width: 3.00%; background: #C359B3;"></div>
-    <div title="Nov 13: +2 achievement(s)" style="width: 2.00%; background: #CA5CAD;"></div>
-    <div title="Nov 15: +1 achievement(s)" style="width: 1.00%; background: #D15FA8;"></div>
-    <div title="Nov 16: +11 achievement(s)" style="width: 11.00%; background: #D862A2;"></div>
-    <div title="Nov 17: +4 achievement(s)" style="width: 4.00%; background: #DF659C;"></div>
-    <div title="Nov 18: +1 achievement(s)" style="width: 1.00%; background: #E66896;"></div>
-    <div title="Dec 1: +3 achievement(s)" style="width: 3.00%; background: #ED6B91;"></div>
-    <div title="Dec 2: +5 achievement(s)" style="width: 5.00%; background: #F46E8B;"></div>
-    <div title="Dec 3: +2 achievement(s)" style="width: 2.00%; background: #FB7185;"></div>
+    <div title="Oct 9th, 2026: +1 achievement(s)" style="width: 1.00%; background: #7C3AED;"></div>
+    <div title="Oct 18th, 2026: +1 achievement(s)" style="width: 1.00%; background: #833DE8;"></div>
+    <div title="Oct 19th, 2026: +4 achievement(s)" style="width: 4.00%; background: #8940E2;"></div>
+    <div title="Oct 20th, 2026: +2 achievement(s)" style="width: 2.00%; background: #9043DD;"></div>
+    <div title="Oct 22nd, 2026: +1 achievement(s)" style="width: 1.00%; background: #9746D7;"></div>
+    <div title="Oct 27th, 2026: +1 achievement(s)" style="width: 1.00%; background: #9D48D2;"></div>
+    <div title="Oct 28th, 2026: +2 achievement(s)" style="width: 2.00%; background: #A44BCC;"></div>
+    <div title="Oct 29th, 2026: +1 achievement(s)" style="width: 1.00%; background: #AB4EC7;"></div>
+    <div title="Oct 30th, 2026: +1 achievement(s)" style="width: 1.00%; background: #B151C1;"></div>
+    <div title="Oct 31st, 2026: +2 achievement(s)" style="width: 2.00%; background: #B854BC;"></div>
+    <div title="Nov 9th, 2026 : +3 achievement(s)" style="width: 3.00%; background: #BF57B6;"></div>
+    <div title="Nov 13th, 2026 : +2 achievement(s)" style="width: 2.00%; background: #C65AB1;"></div>
+    <div title="Nov 15th, 2026 : +1 achievement(s)" style="width: 1.00%; background: #CC5DAB;"></div>
+    <div title="Nov 16th, 2026 : +11 achievement(s)" style="width: 11.00%; background: #D360A6;"></div>
+    <div title="Nov 17th, 2026 : +4 achievement(s)" style="width: 4.00%; background: #DA63A0;"></div>
+    <div title="Nov 18th, 2026 : +1 achievement(s)" style="width: 1.00%; background: #E0659B;"></div>
+    <div title="Dec 1st, 2026 : +3 achievement(s)" style="width: 3.00%; background: #E76895;"></div>
+    <div title="Dec 2nd, 2026 : +5 achievement(s)" style="width: 5.00%; background: #EE6B90;"></div>
+    <div title="Dec 3th, 2026 : +2 achievement(s)" style="width: 2.00%; background: #F46E8A;"></div>
+    <div title="Dec 4th, 2026 : +4 achievement(s)" style="width: 4.00%; background: #FB7185;"></div>
   </div>
 </div>
 
+### December 4th, 2026
+![[From Palicoes, with Love.jpg|75]] ![[Hunter's Bronze Shield.jpg|75]] ![[Great Wirebug Medal.jpg|75]] ![[Hunting Helpers Plate.jpg|75]]
 ### December 3rd, 2026
 ![[Frozen Lampsquid Earring.jpg|75]] ![[Silver Cactus Ring.jpg|75]]
 ### December 2nd, 2026
