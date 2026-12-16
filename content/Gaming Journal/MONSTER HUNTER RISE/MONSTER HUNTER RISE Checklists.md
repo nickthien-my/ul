@@ -62,8 +62,8 @@ tags:
 - [x] Hellbill
 ## Large Monsters (Monster Hunter Rise)
 ### Great Izuchi
-- [ ] Large Crown
-- [ ] Mini Crown
+- [x] Large Crown
+- [x] Mini Crown
 - [x] Scroll
 ### Great Baggi
 - [x] Large Crown
@@ -104,17 +104,17 @@ tags:
 ### Daimyo Hermitaur
 - [x] Large Crown
 - [x] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Khezu
 - [x] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Tetranodon
 - [ ] Large Crown
 - [ ] Mini Crown
 - [x] Scroll
 ### Bishaten
-- [ ] Large Crown
+- [x] Large Crown
 - [x] Mini Crown
 - [x] Scroll
 ### Blood Orange Bishaten
@@ -134,6 +134,10 @@ tags:
 - [x] Mini Crown
 - [x] Scroll
 ### Somnacanth
+- [x] Large Crown
+- [ ] Mini Crown
+- [x] Scroll
+### Aurora Somnacanth
 - [ ] Large Crown
 - [ ] Mini Crown
 - [x] Scroll
@@ -144,18 +148,18 @@ tags:
 ### Barioth
 - [x] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Tobi-Kadachi
 - [ ] Large Crown
 - [ ] Mini Crown
 - [x] Scroll
 ### Magnamalo
-- [ ] Large Crown
+- [x] Large Crown
 - [x] Mini Crown
 - [x] Scroll
 ### Anjanath
 - [ ] Large Crown
-- [ ] Mini Crown
+- [x] Mini Crown
 - [x] Scroll
 ### Nargacuga
 - [x] Large Crown
@@ -167,11 +171,11 @@ tags:
 - [x] Scroll
 ### Goss Harag
 - [ ] Large Crown
-- [x] Mini Crown
+- [ ] Mini Crown
 - [x] Scroll
 ### Garangolm
 - [ ] Large Crown
-- [ ] Mini Crown
+- [x] Mini Crown
 - [ ] Scroll
 ### Shogun Ceanataur
 - [ ] Large Crown
@@ -180,34 +184,57 @@ tags:
 ### Rathalos
 - [x] Large Crown
 - [ ] Mini Crown
-- [ ] Scroll
+- [x] Scroll
 ### Almudron
 - [ ] Large Crown
 - [ ] Mini Crown
 - [x] Scroll
-### Zinogre
+### Magma Almudron
 - [ ] Large Crown
 - [ ] Mini Crown
+- [ ] Scroll
+### Zinogre
+- [x] Large Crown
+- [x] Mini Crown
 - [x] Scroll
 ### Lunagaron
-
 - [ ] Large Crown
 - [x] Mini Crown
 - [ ] Scroll
-### Tigrex
+### Astalos
 - [ ] Large Crown
 - [ ] Mini Crown
+- [ ] Scroll
+### Espinas
+- [x] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Gore Magala
+- [ ] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Seregios
+- [x] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Tigrex
+- [ ] Large Crown
+- [x] Mini Crown
 - [x] Scroll
 ### Diablos
-- [ ] Large Crown
+- [x] Large Crown
 - [x] Mini Crown
 - [x] Scroll
 ### Rakna-Kadaki
 - [ ] Large Crown
 - [ ] Mini Crown
+- [x] Scroll
+### Pyre Rakna-Kadaki
+- [ ] Large Crown
+- [ ] Mini Crown
 - [ ] Scroll
 ### Kushala Daora
-- [ ] Large Crown
+- [x] Large Crown
 - [ ] Mini Crown
 - [ ] Scroll
 ### Chameleos
@@ -218,10 +245,18 @@ tags:
 - [ ] Large Crown
 - [ ] Mini Crown
 - [ ] Scroll
-### Rajang
+### Malzeno
 - [ ] Large Crown
 - [ ] Mini Crown
 - [ ] Scroll
+### Shagaru Magala
+- [ ] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Rajang
+- [x] Large Crown
+- [x] Mini Crown
+- [x] Scroll
 ### Bazelgeuse
 - [ ] Large Crown
 - [ ] Mini Crown
@@ -238,7 +273,35 @@ tags:
 - [ ] Large Crown
 - [ ] Mini Crown
 - [ ] Scroll
-### Apex Arzuros
+### Crimson Glow Valstrax
 - [ ] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Gaismagorm
+- [ ] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Apex Arzuros
+- [x] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Apex Rathian
+- [x] Large Crown
+- [x] Mini Crown
+- [ ] Scroll
+### Apex Mizutsune
+- [x] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Apex Rathalos
+- [x] Large Crown
+- [ ] Mini Crown
+- [ ] Scroll
+### Apex Diablos
+- [x] Large Crown
+- [x] Mini Crown
+- [ ] Scroll
+### Apex Zinogre
+- [x] Large Crown
 - [ ] Mini Crown
 - [ ] Scroll

@@ -43,6 +43,23 @@ title: MONSTER HUNTER RISE
   </div>
 </div>
 
+### December 16th, 2026
+| Icon                                  | Achievement                                                                                                                                                 |
+| :------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Adept Hunter Certificate.jpg\|64]] | **Adept Hunter Certificate**<br><span style="opacity:0.75;font-size:0.9em;">A souvenir from the Guild for completing many high rank quests.</span>          |
+| ![[Fan of True Ascendancy.jpg\|64]]   | **Fan of True Ascendancy**<br><span style="opacity:0.75;font-size:0.9em;">Mark of a hunter who has bested Infernal Springs' most arduous challenges.</span> |
+### December 15th, 2026
+| Icon                                     | Achievement                                                                                                                                         |
+| :--------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Rampage Nemesis Certificate.jpg\|64]] | **Rampage Nemesis Certificate**<br><span style="opacity:0.75;font-size:0.9em;">A souvenir from the Guild for completing many Rampage quests.</span> |
+### December 14th, 2026
+| Icon                           | Achievement                                                                                                                                                        |
+| :----------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Prismatic Chalice.jpg\|64]] | **Prismatic Chalice**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for completing 50 quests in the Flooded Forest. Was found buried under rubble.</span> |
+### December 6th, 2026
+| Icon                               | Achievement                                                                                                                                                       |
+| :--------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Golden Spiribug Plate.jpg\|64]] | **Golden Spiribug Plate**<br><span style="opacity:0.75;font-size:0.9em;">Awarded for gathering 1000 Golden and Gilded Spiribugs. Shines much like they do.</span> |
 ### December 4th, 2026
 | Icon                                  | Achievement                                                                                                                                                               |
 | :------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
